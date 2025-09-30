@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical"
+    >
+
+   <androidx.appcompat.widget.AppCompatButton
+       android:layout_marginTop="300dp"
+       android:id="@+id/but"
+       android:layout_marginLeft="100dp"
+       android:layout_width="303dp"
+       android:layout_height="20dp"
+       android:text="Click me pls"
+       android:background="@color/black"
+       android:textColor="@color/white"
+
+       />
+
+
+
+   <androidx.appcompat.widget.AppCompatButton
+       android:layout_marginTop="30dp"
+       android:id="@+id/but2"
+       android:layout_marginLeft="100dp"
+       android:layout_width="303dp"
+       android:layout_height="20dp"
+       android:text="Сбросить"
+       android:background="@color/black"
+       android:textColor="@color/white"
+
+       />
+
+
+
+
+   <androidx.appcompat.widget.AppCompatButton
+       android:layout_marginTop="30dp"
+       android:id="@+id/but3"
+       android:layout_marginLeft="100dp"
+       android:layout_width="303dp"
+       android:layout_height="20dp"
+       android:text="Фон"
+       android:background="@color/black"
+       android:textColor="@color/white"
+
+       />
+
+
+
+   <androidx.appcompat.widget.AppCompatButton
+       android:layout_marginTop="30dp"
+       android:id="@+id/but4"
+       android:layout_marginLeft="100dp"
+       android:layout_width="303dp"
+       android:layout_height="20dp"
+       android:text="Изменяет цвет"
+       android:background="@color/black"
+       android:textColor="@color/white"
+
+       />
+
+</LinearLayout>
